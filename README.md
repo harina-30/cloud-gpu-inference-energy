@@ -61,3 +61,10 @@ Harina Maveer Kumar, “Measuring the Energy Cost of Cloud GPU Inference: Direct
 ## Licensing
 
 No software or dataset license has been assigned. Please confirm rights and terms for all materials before redistribution or derivative use.
+
+
+## Author contact
+
+**Harina Maveer Kumar**  
+Department of Computer Science and Engineering, SRM Institute of Science and Technology, Tiruchirappalli, India  
+Email: [harinaatde@gmail.com](mailto:harinaatde@gmail.com)
