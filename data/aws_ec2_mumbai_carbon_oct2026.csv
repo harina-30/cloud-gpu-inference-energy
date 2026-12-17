@@ -1,0 +1,2 @@
+usage_month,service,region,total_lbm_emissions_value,total_mbm_emissions_value,total_scope_1_emissions_value,total_scope_2_lbm_emissions_value,total_scope_2_mbm_emissions_value,total_scope_3_lbm_emissions_value,total_scope_3_mbm_emissions_value,cfe_savings_value,model_version
+2026-10,AmazonEC2,Asia Pacific (Mumbai),0.000267,0.000048,0,0.000187,0.000001,0.00008,0.000047,0.000219,v3.0.1
