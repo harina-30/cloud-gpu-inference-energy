@@ -16,12 +16,14 @@ This public repository contains the benchmark implementation, experiment exports
 - `gpu_energy_bench.py` — NVML cumulative-energy benchmark implementation
 - `data/results_aws_t4_selected_columns.csv` — 30 primary runs (five repeats per configuration)
 - `data/results_aws_t4_codecarbon_selected_columns.csv` — 18 separate secondary runs (three repeats per configuration)
-- `data/utilization_per_secondary_run.csv` — one-second utilization samples matched to each timed secondary run and averaged per run
+- `data/utilization_per_secondary_run.csv` — per-run mean of one-second utilization samples matched to each timed secondary run, with sample counts
 - `data/*meta.json` — recorded environment and run settings; availability-zone metadata is omitted
 - `data/aws_ec2_mumbai_carbon_oct2026.csv` — selected Amazon EC2 / Mumbai monthly emissions row
 - `analysis/` — summary tables, bootstrap intervals, and analysis script
 - `figures/results_overview.svg` — vector overview of energy, power, illustrative emissions, and AWS dashboard totals
 - `docs/research_note.md` — methods, interpretation, and limitations
+
+The primary and secondary CSVs are selected-column exports of the instrument logs. Full diagnostic logs are retained by the author; the repository does not claim to contain the complete raw telemetry archive. The manuscript PDF is currently distributed separately from this repository.
 
 ## Recorded environment
 
